@@ -1,0 +1,9 @@
+service-account-key.json
+# GCP deployer / other service account keys (never commit)
+zmr-ai-platform*.json
+*-60ae43e131b1*.json
+__pycache__/
+*.pyc
+.env
+# Local Cloud Run env file (may hold non-secrets you still do not want committed)
+env.cloudrun.yaml
